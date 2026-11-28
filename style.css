@@ -1,0 +1,434 @@
+*{
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+}
+
+#our-aircraft{
+    text-align: center;
+}
+
+body {
+  background: linear-gradient(
+    135deg,
+    #050b18 0%,
+    #0b1830 50%,
+    #07101f 100%
+  );
+  color: #f4f7ff;
+  padding-top: 60px;
+}
+
+.hero {
+  background:
+    radial-gradient(
+      ellipse at 75% 35%,
+      rgba(56, 145, 255, 0.16),
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #07101f,
+      #102440
+    );
+}
+
+.aircraft-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px;
+    padding: 5px 5px 5px 5px;
+    border: 5px solid beige;
+    border-radius: 10px;
+}
+
+#a320 {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.planepic {
+    width: 48%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.aircraft-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.aircraft-description {
+    line-height: 1.6;
+}
+
+.learn-more {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+
+#b777{
+    flex-direction: row;
+}
+   
+
+#b737{
+    flex-direction: row-reverse;
+}
+
+#a350{
+    flex-direction: row-reverse;
+}
+
+
+
+
+#trainingtuff{
+    text-align: center;
+}
+
+.training {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px;
+}
+
+#Flight-training {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.academypic {
+    width: 48%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.program-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.school-description {
+    line-height: 1.6;
+}
+
+.training-learn-more {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+#Flight-training{
+    flex-direction: row;
+}
+
+#fetrain:hover, #atctrain:hover{
+    
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  display: inline-block;
+  padding: 10px 20px;
+  color: #000000;         
+  background-color: #a3a31d;
+  transform: scale(1.05);     
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+
+   
+
+#Aerospace-engineering{
+    flex-direction: row-reverse;
+}
+
+#AEeng:hover{
+  
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  display: inline-block;
+  padding: 10px 20px;
+  color: #000000;         
+  background-color: #a31d1d;
+  transform: scale(1.05);     
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+
+}
+
+#ATC-training{
+    flex-direction: row;
+}
+
+
+#apply-now-training{
+    background-color: #D7DEE7;
+    color: #0B1628;
+    border: 1px solid #F5F7FA;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+button:hover,
+.apply-now-training:hover {
+    background-color: #FFFFFF;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+button:active,
+.apply-now-training:active {
+    transform: translateY(-1px);
+}
+
+
+.contact-body{
+    background-color: #071426;
+}
+
+
+.upper-dock {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 15px;
+  background-color: #102A46; 
+  display: flex;
+  justify-content: left;
+  gap: 20px;
+  z-index: 1000; 
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  margin-bottom: 80px;
+  padding:30px 30px 30px 30px;
+}
+
+
+.upper-dock a {
+  color: #f2f2f2;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background-color 0.3s;
+  text-align: right;
+}
+
+
+.upper-dock a:hover {
+  background-color: #555;
+}
+
+
+.upper-dock a.active {
+  background-color: lightskyblue; 
+  color: white;
+}
+
+
+.content {
+  margin-top: 30px; 
+  padding: 10px;
+}
+
+
+/*HELL YEAH*/
+
+
+.history {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #e2e8f0; 
+}
+
+.history::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background-color: #334155;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+
+.timeline-left,
+.timeline-right {
+    position: relative;
+    width: 100%;
+    min-height: 180px;
+    margin-bottom: 80px;
+    box-sizing: border-box;
+}
+
+
+.history-images {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1e293b;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    z-index: 2;
+}
+
+
+.timeline-left h2 {
+    position: absolute;
+    right: calc(50% + 90px); 
+    top: 20px;
+    margin: 0;
+    font-size: 2rem;
+    color: #ffffff;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.timeline-left p {
+    position: absolute;
+    left: calc(50% + 90px); 
+    top: 20px;
+    margin: 0;
+    text-align: left;
+    max-width: 380px;
+}
+
+
+.timeline-right h2 {
+    position: absolute;
+    left: calc(50% + 90px); 
+    top: 20px;
+    margin: 0;
+    font-size: 2rem;
+    color: #ffffff;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.timeline-right p {
+    position: absolute;
+    right: calc(50% + 90px); 
+    top: 20px;
+    margin: 0;
+    text-align: right;
+    max-width: 380px;
+}
+
+
+.history p {
+    display: block;
+    margin-bottom: 8px;
+    color: #94a3b8;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+
+@media screen and (max-width: 768px) {
+    .history::before {
+        left: 40px;
+    }
+
+    .history-images {
+        left: 40px;
+        width: 80px;
+        height: 80px;
+    }
+
+    .timeline-left,
+    .timeline-right {
+        margin-bottom: 60px;
+        min-height: auto;
+    }
+
+    .timeline-left h2,
+    .timeline-right h2,
+    .timeline-left p,
+    .timeline-right p {
+        position: relative;
+        left: 100px !important;
+        right: auto !important;
+        text-align: left !important;
+        max-width: calc(100% - 120px);
+        margin-bottom: 10px;
+    }
+}
+
+#peak {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: clamp(3rem, 15vw, 12rem);
+}
+
+.timeline-left p:hover{
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  display: inline-block;
+  padding: 10px 20px;
+  color: #000000;         
+  background-color: #a3a31d;
+  transform: scale(1.05);     
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+
+.timeline-right p:hover{
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  display: inline-block;
+  padding: 10px 20px;
+  color: #000000;         
+  background-color: #da3a31;
+  transform: scale(1.05);     
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+}
+
+
+.contact-page{
+    background: linear-gradient(
+    135deg,
+    #050b18 0%,
+    #0b1830 50%,
+    #07101f 100%
+  );
+  color: #f4f7ff;
+}
+
+.form-group{
+    width: fit-content;
+    height: fit-content;
+    padding-bottom: 30px;
+    
+}
+
+.contact-section{
+  display: flex;
+  flex-direction: column;     
+  justify-content: flex-start; 
+  align-items: center;         
+}
+
+.onehis{
+    text-align: center;
+}
+
+.onehisp{
+    text-align: center;
+}
