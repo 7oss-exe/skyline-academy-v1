@@ -18,7 +18,9 @@ Gallery – pictures relating to aviation.
 History – a fictional history of Skyline.
 
 Contact – contact details and form.
+
 ##############################################
+
 Tools
 
 HTML5
@@ -32,6 +34,7 @@ CSS positioning
 CSS gradients and animation
 
 Media Queries
+
 ####################################################
 
 What I learnt
