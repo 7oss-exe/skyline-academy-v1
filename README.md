@@ -94,3 +94,5 @@ Reflection
 Whilst this project is not about providing flawless coding, it is about reflecting my development. There is often much evolution between projects and so it is interesting to analyse and understand this progression.
 
 Although I am not boastful about my work (as it is the best), I am proud of my commitment. I cannot cease now.
+
+link: https://stupendous-queijadas-d3d69e.netlify.app/training
